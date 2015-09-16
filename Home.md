@@ -1,0 +1,5 @@
+# Available Plugins
+## Optimizers:
+* [Jpeg-Recompress](jpegrecompress)
+* [Opti-png](optipng)
+* [Png-Crush](pngcrush)
