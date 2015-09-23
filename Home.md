@@ -4,3 +4,4 @@
 * [Opti-png](optipng)
 * [Png-Crush](pngcrush)
 * [[JPEG2000]]
+* [[Mozjpeg]]
