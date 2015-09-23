@@ -5,3 +5,4 @@
 * [Png-Crush](pngcrush)
 * [[JPEG2000]]
 * [[Mozjpeg]]
+* [[Pngquant]]
