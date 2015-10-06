@@ -6,3 +6,4 @@
 * [[JPEG2000]]
 * [[Mozjpeg]]
 * [[Pngquant]]
+* [[Auto]]
